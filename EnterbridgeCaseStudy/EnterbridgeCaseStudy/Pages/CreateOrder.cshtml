@@ -1,0 +1,30 @@
+﻿@page
+@model EnterbridgeCaseStudy.Pages.CreateOrderModel
+
+<h2>Create an Order<</h2>
+
+<form method="post">
+    <div class="mb-3">
+        <label>Product IDs</label>
+        <input asp-for="ProductIds" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Order Date</label>
+        <input asp-for="OrderDate" type="date" class="form-control" />
+    </div>
+
+    <button class="btn btn-primary">Create Order</button>
+</form>
+
+@if (Model.CreatedOrder != null)
+{
+    <div>
+        <h3>Order Created Successfully!</h3>
+        <p>Order ID: @Model.CreatedOrder.Id</p>
+        <p>Order Date: @Model.CreatedOrder.OrderDate</p>
+        <p>Total Price: @Model.CreatedOrder.TotalPrice</p>
+    </div>
+}
+
+@{
+}
