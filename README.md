@@ -12,3 +12,11 @@ Summary
 ## Features
 	* Entity Framework Core: Seamless data persistence with MySQL.
 	* MySQL: MySQL database used to store order data.
+	
+### TO DO
+	* Create DTO classes to retrieve Product and Price data from the API
+	* Create a page to use a user already in the database or to add a User.
+	* Add a column in the Order table on Notes to explain why an order may have been rejected.
+	* Create environment files so that the company can test and run this application in different environments (PROD, DEV, QA)
+	* Add search feature for user to be able to find different items based on different filters and connect it to /api/products
+	* Create a product response which would combine Products and Price data in one Json object 
